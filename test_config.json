@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "MyDataApp",
+    "version": "2.1.0",
+    "debug": true
+  },
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "credentials": {
+      "username": "admin",
+      "password": "secure_pass123"
+    }
+  },
+  "features": {
+    "items": [
+      {
+        "name": "authentication"
+      },
+      {
+        "name": "caching"
+      },
+      {
+        "name": "logging"
+      }
+    ],
+    "enabled": false,
+    "timeout": 30,
+    "ttl": 3600,
+    "level": "debug"
+  },
+  "paths": {
+    "data": "/var/data",
+    "logs": "/var/logs",
+    "temp": "/tmp/app"
+  }
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory>
+  <warehouse location="New York">
+    <item id="SKU001">
+      <name>Laptop</name>
+      <quantity>45</quantity>
+      <price>899.99</price>
+      <inStock>true</inStock>
+    </item>
+    <item id="SKU002">
+      <name>Mouse</name>
+      <quantity>250</quantity>
+      <price>24.99</price>
+      <inStock>true</inStock>
+    </item>
+  </warehouse>
+  <warehouse location="Los Angeles">
+    <item id="SKU003">
+      <name>Keyboard</name>
+      <quantity>120</quantity>
+      <price>79.99</price>
+      <inStock>true</inStock>
+    </item>
+    <item id="SKU004">
+      <name>Monitor</name>
+      <quantity>30</quantity>
+      <price>299.99</price>
+      <inStock>false</inStock>
+    </item>
+  </warehouse>
+</inventory>

@@ -1,0 +1,33 @@
+{
+  "people": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "age": 28,
+      "email": "alice@example.com",
+      "active": true,
+      "tags": ["developer", "python", "team-lead"]
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "age": 35,
+      "email": "bob@example.com",
+      "active": true,
+      "tags": ["designer", "ui-ux"]
+    },
+    {
+      "id": 3,
+      "name": "Charlie Brown",
+      "age": 22,
+      "email": "charlie@example.com",
+      "active": false,
+      "tags": ["intern", "learning"]
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-07-23",
+    "total_count": 3
+  }
+}

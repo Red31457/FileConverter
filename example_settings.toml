@@ -1,0 +1,22 @@
+# Application Settings
+
+[server]
+host = "0.0.0.0"
+port = 8080
+workers = 4
+timeout = 120
+
+[security]
+enable_ssl = true
+session_timeout = 3600
+max_login_attempts = 5
+
+[cache]
+backend = "redis"
+expiry = 86400
+max_size = 1000
+
+[logging]
+level = "INFO"
+format = "json"
+output = "stdout"

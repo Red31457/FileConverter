@@ -1,0 +1,27 @@
+app:
+  name: MyDataApp
+  version: 2.1.0
+  debug: true
+
+database:
+  host: localhost
+  port: 5432
+  credentials:
+    username: admin
+    password: secure_pass123
+
+features:
+  - name: authentication
+    enabled: true
+    timeout: 30
+  - name: caching
+    enabled: true
+    ttl: 3600
+  - name: logging
+    enabled: false
+    level: debug
+
+paths:
+  data: /var/data
+  logs: /var/logs
+  temp: /tmp/app

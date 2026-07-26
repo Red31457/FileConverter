@@ -1,0 +1,132 @@
+{
+  "inventory": {
+    "warehouse": [
+      {
+        "warehouse": {
+          "@attributes": {
+            "location": "New York"
+          },
+          "item": [
+            {
+              "item": {
+                "@attributes": {
+                  "id": "SKU001"
+                },
+                "name": {
+                  "name": {
+                    "#text": "Laptop"
+                  }
+                },
+                "quantity": {
+                  "quantity": {
+                    "#text": "45"
+                  }
+                },
+                "price": {
+                  "price": {
+                    "#text": "899.99"
+                  }
+                },
+                "inStock": {
+                  "inStock": {
+                    "#text": "true"
+                  }
+                }
+              }
+            },
+            {
+              "item": {
+                "@attributes": {
+                  "id": "SKU002"
+                },
+                "name": {
+                  "name": {
+                    "#text": "Mouse"
+                  }
+                },
+                "quantity": {
+                  "quantity": {
+                    "#text": "250"
+                  }
+                },
+                "price": {
+                  "price": {
+                    "#text": "24.99"
+                  }
+                },
+                "inStock": {
+                  "inStock": {
+                    "#text": "true"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "warehouse": {
+          "@attributes": {
+            "location": "Los Angeles"
+          },
+          "item": [
+            {
+              "item": {
+                "@attributes": {
+                  "id": "SKU003"
+                },
+                "name": {
+                  "name": {
+                    "#text": "Keyboard"
+                  }
+                },
+                "quantity": {
+                  "quantity": {
+                    "#text": "120"
+                  }
+                },
+                "price": {
+                  "price": {
+                    "#text": "79.99"
+                  }
+                },
+                "inStock": {
+                  "inStock": {
+                    "#text": "true"
+                  }
+                }
+              }
+            },
+            {
+              "item": {
+                "@attributes": {
+                  "id": "SKU004"
+                },
+                "name": {
+                  "name": {
+                    "#text": "Monitor"
+                  }
+                },
+                "quantity": {
+                  "quantity": {
+                    "#text": "30"
+                  }
+                },
+                "price": {
+                  "price": {
+                    "#text": "299.99"
+                  }
+                },
+                "inStock": {
+                  "inStock": {
+                    "#text": "false"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

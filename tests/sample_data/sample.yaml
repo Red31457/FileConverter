@@ -1,0 +1,22 @@
+users:
+  -
+    id: 1
+    name: alice
+    age: 28
+    email: alice@example.com
+    active: true
+  -
+    id: 2
+    name: bob
+    age: 35
+    email: bob@example.com
+    active: false
+  -
+    id: 3
+    name: charlie
+    age: 22
+    email: charlie@example.com
+    active: true
+metadata:
+  version: 1.0
+  timestamp: 2024-01-15T10:30:00Z

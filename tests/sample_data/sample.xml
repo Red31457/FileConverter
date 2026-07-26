@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <metadata>
+    <version>1.0</version>
+    <timestamp>2024-01-15T10:30:00Z</timestamp>
+  </metadata>
+  <users>
+    <user>
+      <id>1</id>
+      <name>alice</name>
+      <age>28</age>
+      <email>alice@example.com</email>
+      <active>true</active>
+    </user>
+    <user>
+      <id>2</id>
+      <name>bob</name>
+      <age>35</age>
+      <email>bob@example.com</email>
+      <active>false</active>
+    </user>
+    <user>
+      <id>3</id>
+      <name>charlie</name>
+      <age>22</age>
+      <email>charlie@example.com</email>
+      <active>true</active>
+    </user>
+  </users>
+</root>

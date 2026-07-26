@@ -1,0 +1,2 @@
+people,metadata.version,metadata.last_updated,metadata.total_count
+"[{'id': 1, 'name': 'Alice Johnson', 'age': 28, 'email': 'alice@example.com', 'active': True, 'tags': ['developer', 'python', 'team-lead']}, {'id': 2, 'name': 'Bob Smith', 'age': 35, 'email': 'bob@example.com', 'active': True, 'tags': ['designer', 'ui-ux']}, {'id': 3, 'name': 'Charlie Brown', 'age': 22, 'email': 'charlie@example.com', 'active': False, 'tags': ['intern', 'learning']}]",1.0,2026-07-23,3
